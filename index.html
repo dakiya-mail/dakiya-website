@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dakiya: your mail, on your own server</title>
+  <meta name="description" content="Dakiya is an open source mail client you run on your own server: all your accounts, calendars and contacts, in the browser and on Android.">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="images/icon.png">
+  <link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js"></script>
+</head>
+<body>
+  <p class="ai"><b>This is an AI project.</b> Its code, tests and documentation are written with AI, directed by a person. No independent security firm has audited it, so look it over before you trust it with your mail.</p>
+  <header>
+    <a class="home" href="./"><img src="images/icon.png" width="28" height="28" alt="">Dakiya</a>
+    <nav aria-label="Page"><a href="#why">Why</a><a href="#screens">Screens</a><a href="#features">Features</a><a href="#install">Install</a><a href="https://github.com/dakiya-mail/dakiya">Source</a></nav>
+    <button id="theme" type="button" hidden></button>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Your mail, on your own server.</h1>
+      <p class="lead">All your mail accounts, calendars and contacts in one quiet place, in the browser and on Android. Open source and free to use.</p>
+      <p class="go"><a href="#install">Install it</a><a href="https://github.com/dakiya-mail/dakiya">See the source</a></p>
+      <div class="split" id="split">
+        <img src="images/mail-light.webp" width="1360" height="850" alt="Dakiya's inbox with a conversation open beside it, in light colours">
+        <img src="images/mail-dark.webp" width="1360" height="850" alt="The same screen in dark colours">
+        <i></i>
+        <input id="line" type="range" min="0" max="100" value="50" aria-label="How much of the screen is shown in light colours">
+      </div>
+      <p class="hint">Drag the line to compare light and dark. The people and mail in these pictures are made up.</p>
+    </section>
+    <section class="band why" id="why">
+      <h2>Made to get away from ads</h2>
+      <div>
+        <p><b>No ads in your mail.</b> Too many mail apps put them in the interface, between you and your own messages. Dakiya has none.</p>
+        <p><b>Your mail stays yours.</b> Run it beside a mail server of your own, such as <a href="https://mailcow.email">mailcow</a>, and your messages are stored on your server and read through your server. It works with Gmail, Outlook.com and Yahoo too; that mail then also stays with them.</p>
+      </div>
+    </section>
+    <section class="band" id="screens">
+      <h2>See it in light and dark</h2>
+      <p class="lead">Switch the page at the top and the pictures follow. Press one to see all of it.</p>
+      <div class="bento">
+        <article class="tile big">
+          <div><h3>Calendar</h3><p>In step with Google, Microsoft, iCloud and others.</p></div>
+          <button type="button" class="pic" data-full="calendar" aria-label="See the whole picture: A week in the calendar">
+            <img class="l" src="images/calendar-light.webp" width="1360" height="850" loading="lazy" alt="A week in the calendar, in light colours">
+            <img class="d" src="images/calendar-dark.webp" width="1360" height="850" loading="lazy" alt="A week in the calendar, in dark colours">
+          </button>
+        </article>
+        <article class="tile tall">
+          <div><h3>On your phone</h3><p>In its browser, or with the <a href="https://github.com/dakiya-mail/dakiya-android">Android app</a>, which adds notifications and reading offline.</p></div>
+          <button type="button" class="pic" data-full="phone-list" aria-label="See the whole picture: The inbox in a phone’s browser">
+            <img class="l" src="images/phone-list-light.webp" width="390" height="800" loading="lazy" alt="The inbox in a phone’s browser, in light colours">
+            <img class="d" src="images/phone-list-dark.webp" width="390" height="800" loading="lazy" alt="The inbox in a phone’s browser, in dark colours">
+          </button>
+        </article>
+        <article class="tile near">
+          <div><h3>Writing</h3><p>Formatting, templates, undo send and send later.</p></div>
+          <button type="button" class="pic" data-full="compose" aria-label="See the whole picture: A reply being written">
+            <img class="l" src="images/compose-light.webp" width="1360" height="850" loading="lazy" alt="A reply being written, in light colours">
+            <img class="d" src="images/compose-dark.webp" width="1360" height="850" loading="lazy" alt="A reply being written, in dark colours">
+          </button>
+        </article>
+        <article class="tile people">
+          <div><h3>Contacts</h3><p>On your other devices too, over CardDAV.</p></div>
+          <button type="button" class="pic" data-full="contacts" aria-label="See the whole picture: The contacts, with one person open">
+            <img class="l" src="images/contacts-light.webp" width="1360" height="850" loading="lazy" alt="The contacts, with one person open, in light colours">
+            <img class="d" src="images/contacts-dark.webp" width="1360" height="850" loading="lazy" alt="The contacts, with one person open, in dark colours">
+          </button>
+        </article>
+        <article class="tile looks">
+          <div><h3>Themes</h3><p>Ten light styles, twelve dark ones, and an accent of your own.</p></div>
+          <button type="button" class="pic" data-full="settings" aria-label="See the whole picture: The theme page of Settings">
+            <img class="l" src="images/settings-light.webp" width="1360" height="850" loading="lazy" alt="The theme page of Settings, in light colours">
+            <img class="d" src="images/settings-dark.webp" width="1360" height="850" loading="lazy" alt="The theme page of Settings, in dark colours">
+          </button>
+        </article>
+        <article class="tile talk">
+          <div><h3>Conversations</h3><p>A whole exchange on one page.</p></div>
+          <button type="button" class="pic" data-full="phone-message" aria-label="See the whole picture: A conversation in a phone’s browser">
+            <img class="l" src="images/phone-message-light.webp" width="390" height="800" loading="lazy" alt="A conversation in a phone’s browser, in light colours">
+            <img class="d" src="images/phone-message-dark.webp" width="390" height="800" loading="lazy" alt="A conversation in a phone’s browser, in dark colours">
+          </button>
+        </article>
+      </div>
+    </section>
+    <section class="band" id="features">
+      <h2>Made for a full inbox</h2>
+      <ul class="feats">
+        <li><h3>Any mail account</h3><p>IMAP and SMTP servers, Gmail, Outlook.com and Yahoo, together or one at a time.</p></li><li><h3>A calmer inbox</h3><p>Search, tags, rules, snooze, undo send, send later, templates and blocked senders.</p></li><li><h3>Shared mailboxes</h3><p>Access for each person, and a warning before two people answer the same message.</p></li><li><h3>Safer sign-in</h3><p>Two-step codes, passkeys, Google or an LDAP directory. S/MIME signing and encryption.</p></li><li><h3>Run it for others</h3><p>Users, groups, roles, an audit log and nightly backups.</p></li><li><h3>AI help, if you want it</h3><p>ChatGPT, Claude, Gemini or your own Ollama server. Off until an administrator sets it up.</p></li>
+      </ul>
+      <p class="lead">Dakiya is not a mail server: it works with the one you have. <a href="https://github.com/dakiya-mail/dakiya/blob/main/docs/limits.md">What it does not do</a> is written down too.</p>
+    </section>
+    <section class="band" id="install">
+      <div class="setup">
+        <div>
+          <h2>Three lines to install</h2>
+          <p>On Debian 12 or 13, or Ubuntu 24.04 or 26.04 (64-bit Intel or AMD), with the <code>.deb</code> and <code>install.sh</code> from the <a href="https://github.com/dakiya-mail/dakiya/releases">newest release</a>:</p>
+          <div class="term"><button type="button" id="copy" hidden>Copy</button><pre id="lines">chmod +x install.sh
+sudo ./install.sh dakiya_*_amd64.deb
+sudo dakiya-public mail.example.com</pre></div>
+          <p>The last one opens it to the internet, with a certificate and a firewall. The <a href="https://github.com/dakiya-mail/dakiya#install-it">README</a> has the rest.</p>
+        </div>
+        <div>
+          <h2>Seven steps to make it safe</h2>
+          <ol><li>Replace the first administrator password</li><li>Serve it over HTTPS only</li><li>Keep two-step sign-in on for everyone</li><li>Lock down SSH: a key, and no passwords</li><li>Keep a private copy of the settings file and its key</li><li>Keep a second copy of the backups elsewhere</li><li>Install new versions when they come out</li></ol>
+          <p><a href="https://github.com/dakiya-mail/dakiya#after-you-install-it">How to do each one</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><span>Dakiya is free software under the AGPL, version 3 or later.</span><a href="https://github.com/dakiya-mail/dakiya">Server and web app</a><a href="https://github.com/dakiya-mail/dakiya-android">Android app</a><a href="https://github.com/dakiya-mail/dakiya/security">Report a security problem</a></footer>
+  <dialog id="full" aria-label="The whole picture"><img alt=""><button type="button">Close</button></dialog>
+</body>
+</html>
